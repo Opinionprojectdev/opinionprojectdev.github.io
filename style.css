@@ -116,12 +116,13 @@ section.block h2 { font-size: 28px; letter-spacing: -0.5px; margin: 0 0 16px; }
 }
 
 /* Captures d'écran de l'app (website/img), dans un cadre d'iPhone. */
-.screens { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; max-width: 1080px; margin: 0 auto; padding: 8px 22px 64px; }
+.screens { display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px; max-width: 1240px; margin: 0 auto; padding: 8px 22px 64px; }
 .screen-item { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; }
 .screen-item .phone {
   width: 100%; max-width: 250px; padding: 7px; border-radius: 40px;
   background: #1c1c1e; box-shadow: 0 22px 50px rgba(0,0,0,0.16), inset 0 0 0 1.5px #3a3a3c;
 }
-.screen-item .phone img { display: block; width: 100%; height: auto; aspect-ratio: 1170 / 2532; border-radius: 33px; }
+.screen-item .phone img { display: block; width: 100%; height: auto; aspect-ratio: 1320 / 2868; border-radius: 33px; }
 .screen-item figcaption { font-size: 14px; color: var(--muted); text-align: center; max-width: 230px; }
-@media (max-width: 900px) { .screens { grid-template-columns: repeat(2, 1fr); row-gap: 36px; } }
+@media (max-width: 1100px) { .screens { grid-template-columns: repeat(3, 1fr); row-gap: 36px; } }
+@media (max-width: 700px) { .screens { grid-template-columns: repeat(2, 1fr); } }
