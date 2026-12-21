@@ -51,11 +51,10 @@ a { color: inherit; }
 .site-nav a { text-decoration: none; color: var(--muted); }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--text); }
 
-/* Logo : trois barres arrondies (components/header-logo.tsx) */
-.logo { display: inline-flex; flex-direction: column; gap: 2px; }
-.logo span { display: block; width: 28px; height: 5.5px; border-radius: 3px; background: var(--text); }
-.logo.big { gap: 3.5px; }
-.logo.big span { width: 56px; height: 11px; border-radius: 6px; }
+/* Logo : celui de l'app, trois bulles noir de jais (website/logo.svg,
+   généré depuis assets/icon-source/logo.svg). */
+.logo { display: block; width: 28px; height: auto; }
+.logo.big { width: 56px; margin: 0 auto; }
 
 /* Accueil */
 .hero { text-align: center; padding: 72px 0 56px; }
