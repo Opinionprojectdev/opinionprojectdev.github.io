@@ -46,7 +46,7 @@ a { color: inherit; }
 /* En-tête */
 .site-header { border-bottom: 1px solid var(--border); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 20px; letter-spacing: -0.3px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 20px; letter-spacing: -0.3px; white-space: nowrap; }
 .site-nav { display: flex; gap: 20px; font-size: 14px; }
 .site-nav a { text-decoration: none; color: var(--muted); }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--text); }
@@ -110,6 +110,7 @@ section.block h2 { font-size: 28px; letter-spacing: -0.5px; margin: 0 0 16px; }
 
 @media (max-width: 560px) {
   .site-nav { gap: 14px; }
+  .brand { font-size: 18px; gap: 8px; }
   .site-nav .hide-sm { display: none; }
   .hero { padding: 48px 0 40px; }
 }
